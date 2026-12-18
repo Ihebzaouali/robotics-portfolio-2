@@ -407,5 +407,11 @@ draw(reduce?12.2:(ms/1000)%T);frameId=requestAnimationFrame(frame)}
 function startFrame(){if(!frameId&&!document.hidden)frameId=requestAnimationFrame(frame)}startFrame();document.addEventListener('visibilitychange',startFrame);
 })();
 </script>
+<script>
+document.querySelectorAll('a[href^="http"]').forEach(function(a){
+  a.target = '_blank';
+  a.rel = 'noopener noreferrer';
+});
+</script>  
 </body>
 </html>
